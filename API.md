@@ -24,13 +24,6 @@
 
 `GET /me/places/{placeId}`
 
-
-# Post Action
-
-`POST /actions?token={token}`
-
-# Shelf
-
 ## Update User Shelf Content
 
 `PATCH /me/shelves/{shelfId}`
@@ -38,3 +31,12 @@
 ## Update Shelf Size
 
 `PUT /me/shelves/size`
+
+# Post Action
+
+`POST /actions`
+
+# Get Other User Data
+
+`GET /users?userIds=1,2,3`
+
