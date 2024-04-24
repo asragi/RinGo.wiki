@@ -2,11 +2,30 @@
 
 ## Get User Resources
 
-`GET /users/{userId}?token={token}`
+`GET /me/resources`
 
-# Pages
+## Get Item List
 
-## Post Action
+`GET /me/items`
+
+### Get Item Detail
+
+`GET /me/items/{itemId}`
+
+## Get Skill List
+
+`GET /me/skills`
+
+## Get Place List
+
+`GET /me/places`
+
+## Get Place Action Detail
+
+`GET /me/places/{placeId}`
+
+
+# Post Action
 
 `POST /actions?token={token}`
 
@@ -14,7 +33,8 @@
 
 ## Update User Shelf Content
 
-`PATCH /users/{userId}/shelves/{shelfId}`
+`PATCH /me/shelves/{shelfId}`
 
 ## Update Shelf Size
 
+`PUT /me/shelves/size`
